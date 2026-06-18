@@ -1,9 +1,15 @@
 # Album Library
 
-An album manager for [foobar2000](https://www.foobar2000.org/). It scans your
-music folders (reading audio tags) and builds a database you can fuzzy-search
-live by artist, composer, or album. You can view album art, open the booklet
-PDF, and send the album to foobar2000 for playback.
+A manager for a local collection of downloaded **classical music**, paired with
+[foobar2000](https://www.foobar2000.org/). It scans your music folders (reading
+audio tags) and builds a database you can fuzzy-search live by composer, artist,
+or album. You can view album art, open the booklet PDF, and send the album to
+foobar2000 for playback.
+
+It's built for the way classical releases are tagged: the **Deep scan** mode
+aggregates every track's composer, album artist, and performer names, so you can
+find an album by its composer or by a featured soloist, not just the headline
+artist. (It is not aimed at pop, rock, or other single-artist libraries.)
 
 The project is two pieces:
 
